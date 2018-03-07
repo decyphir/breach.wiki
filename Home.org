@@ -1,5 +1,5 @@
 Welcome to the breach wiki!
 
-[[TroubleshootInstall.org][Troubleshooting installation problems]]
+[[TroubleshootInstall][Troubleshooting installation problems]]
 
 
